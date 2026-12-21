@@ -4,4 +4,4 @@
 
 | Facility Overview | Top-Down Circuit Wiring |
 | :---: | :---: | :---: |
-| ![Facility Overview](Firststep.mp4) | ![First Circuit Realisation](Beginnersteps.jpeg) |
+| ![First Step Observation](Firststep.mp4) | ![First Circuit Realisation](Beginnersteps.jpeg) |
